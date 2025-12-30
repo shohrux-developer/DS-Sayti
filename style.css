@@ -1,0 +1,102 @@
+
+.card1{
+    transition: all 1s ease;
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+}
+.card1:hover{
+    transition: all 1s ease;
+    width: 250px;
+    height: 250px;
+    border: 3px solid orange;
+    cursor: grab;
+    font-size: 20px;
+}
+.card1 .card-img-top :hover{
+    width: 100px;
+    height: 100px;
+    border: 3px solid blue;
+}
+.Aa{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.Aa:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+
+.B{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.B:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.C{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.C:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.D{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.D:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.V{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.V:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.L{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.L:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.H{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.H:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.N{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.N:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
+.M{
+    font-size: 15px;
+    transition: all 0.1s ease;
+}
+.M:hover{
+    font-size: 15px;
+    color: blue;
+    transition: all 0.1s ease;
+}
